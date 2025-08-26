@@ -1,0 +1,15 @@
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\bin\Debug\net9.0\iniciar e fechar.exe
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\bin\Debug\net9.0\iniciar e fechar.deps.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\bin\Debug\net9.0\iniciar e fechar.runtimeconfig.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\bin\Debug\net9.0\iniciar e fechar.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\bin\Debug\net9.0\iniciar e fechar.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.AssemblyInfoInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.AssemblyInfo.cs
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.csproj.CoreCompileInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.sourcelink.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\refint\iniciar e fechar.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\iniciar e fechar.genruntimeconfig.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\iniciar e fechar\obj\Debug\net9.0\ref\iniciar e fechar.dll

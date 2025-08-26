@@ -1,0 +1,34 @@
+Estrutura de Dados 
+aula: 06/08/2025
+
+
+	 Pasta-arquivo-abrir powershell-
+		dotnet new console -n "arrays"
+
+	ls/dir - olhar a pasta feita
+
+	dotnet rum - testar o dotnet
+
+	sdk - Software Development Kit (Kit de Desenvolvimento de Software)
+
+atalhos do professor
+
+usar o FN + Home e And para facilitar e agilizar a movimentação no codigo
+
+camelCase - primeira palavra em minusculo e a segunda em diante em maiusculo
+
+lowercase - tudo minusculo
+
+
+laços de repetição = contador, flag e acumulador
+
+
+
+atividade jogo da velha
+
+padrão = na horizontal todos os i são iguais
+	na vertical todos os j são iguais
+	na diagonal i e j são iguais
+	na transversal a soma do i+j é 2
+
+criar uma matriz onde a pessoa coloca os valores e tenta acertar o jogo da velha

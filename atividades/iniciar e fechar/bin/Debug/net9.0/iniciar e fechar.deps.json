@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "iniciar e fechar/1.0.0": {
+        "runtime": {
+          "iniciar e fechar.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "iniciar e fechar/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

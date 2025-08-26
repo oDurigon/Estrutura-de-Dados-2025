@@ -1,0 +1,30 @@
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\bin\Debug\net9.0\Recursivo.exe
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\bin\Debug\net9.0\Recursivo.deps.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\bin\Debug\net9.0\Recursivo.runtimeconfig.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\bin\Debug\net9.0\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\bin\Debug\net9.0\Recursivo.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.AssemblyInfoInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.AssemblyInfo.cs
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.csproj.CoreCompileInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.sourcelink.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\refint\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\Recursivo.genruntimeconfig.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo\obj\Debug\net9.0\ref\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\bin\Debug\net9.0\Recursivo.exe
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\bin\Debug\net9.0\Recursivo.deps.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\bin\Debug\net9.0\Recursivo.runtimeconfig.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\bin\Debug\net9.0\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\bin\Debug\net9.0\Recursivo.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.AssemblyInfoInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.AssemblyInfo.cs
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.csproj.CoreCompileInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.sourcelink.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\refint\Recursivo.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\Recursivo.genruntimeconfig.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\Recursivo aula 4\obj\Debug\net9.0\ref\Recursivo.dll

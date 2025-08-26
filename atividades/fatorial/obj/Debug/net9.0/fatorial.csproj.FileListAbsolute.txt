@@ -1,0 +1,15 @@
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\bin\Debug\net9.0\fatorial.exe
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\bin\Debug\net9.0\fatorial.deps.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\bin\Debug\net9.0\fatorial.runtimeconfig.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\bin\Debug\net9.0\fatorial.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\bin\Debug\net9.0\fatorial.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.AssemblyInfoInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.AssemblyInfo.cs
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.csproj.CoreCompileInputs.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.sourcelink.json
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\refint\fatorial.dll
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.pdb
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\fatorial.genruntimeconfig.cache
+C:\Users\mateu\Unoesc\Estrutura de Dados 2025 2º semestre\atividades\fatorial\obj\Debug\net9.0\ref\fatorial.dll

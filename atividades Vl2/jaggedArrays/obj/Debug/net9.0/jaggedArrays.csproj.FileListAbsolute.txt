@@ -1,0 +1,15 @@
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\bin\Debug\net9.0\jaggedArrays.exe
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\bin\Debug\net9.0\jaggedArrays.deps.json
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\bin\Debug\net9.0\jaggedArrays.runtimeconfig.json
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\bin\Debug\net9.0\jaggedArrays.dll
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\bin\Debug\net9.0\jaggedArrays.pdb
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.AssemblyInfoInputs.cache
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.AssemblyInfo.cs
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.csproj.CoreCompileInputs.cache
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.sourcelink.json
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.dll
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\refint\jaggedArrays.dll
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.pdb
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\jaggedArrays.genruntimeconfig.cache
+C:\Users\mateu\OneDrive\Documentos\Unoesc\Estrutura de Dados 2025 2º semestre\jaggedArrays\obj\Debug\net9.0\ref\jaggedArrays.dll
