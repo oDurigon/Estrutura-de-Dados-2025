@@ -1,0 +1,138 @@
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Dictionary<string, string> rastreios = new Dictionary<string, string>();
+        Dictionary<string, string> barrasParaRastreio = new Dictionary<string, string>();
+
+        Console.WriteLine("Sistema de Gerenciamento de Pacotes - Empresa de Logística");
+        Console.Write("Quantos pacotes deseja cadastrar? ");
+        int quantidade;
+        while (!int.TryParse(Console.ReadLine(), out quantidade) || quantidade < 0)
+        {
+            Console.Write("Entrada inválida. Digite um número inteiro não negativo: ");
+        }
+
+        for (int i = 0; i < quantidade; i++)
+        {
+            Console.WriteLine($"\n--- Cadastro do Pacote {i + 1} ---");
+
+            string codigoRastreio;
+            do
+            {
+                Console.Write("Digite o código de rastreio (único): ");
+                codigoRastreio = Console.ReadLine()?.Trim().ToUpper();
+                if (string.IsNullOrEmpty(codigoRastreio))
+                {
+                    Console.WriteLine("❌ Erro: O código de rastreio não pode ser vazio. Tente novamente.");
+                    continue;
+                }
+                if (rastreios.ContainsKey(codigoRastreio))
+                {
+                    Console.WriteLine("❌ Erro: Este código de rastreio já está cadastrado! Escolha outro.");
+                    codigoRastreio = null;
+                }
+            } while (codigoRastreio == null);
+
+            string codigoBarras;
+            do
+            {
+                Console.Write("Digite o código de barras da encomenda (único): ");
+                codigoBarras = Console.ReadLine()?.Trim().ToUpper();
+                if (string.IsNullOrEmpty(codigoBarras))
+                {
+                    Console.WriteLine("❌ Erro: O código de barras não pode ser vazio. Tente novamente.");
+                    continue;
+                }
+                if (rastreios.ContainsValue(codigoBarras))
+                {
+                    Console.WriteLine("❌ Erro: Este código de barras já está vinculado a outro pacote! Escolha outro.");
+                    codigoBarras = null;
+                }
+            } while (codigoBarras == null);
+
+            rastreios.Add(codigoRastreio, codigoBarras);
+            barrasParaRastreio.Add(codigoBarras, codigoRastreio);
+            Console.WriteLine("✔ Pacote cadastrado com sucesso!");
+        }
+
+        if (quantidade > 0)
+        {
+            Console.WriteLine($"\n--- Resumo: {rastreios.Count} pacotes cadastrados ---");
+            foreach (var item in rastreios)
+            {
+                Console.WriteLine($"Rastreio: {item.Key} | Barras: {item.Value}");
+            }
+        }
+        else
+        {
+            Console.WriteLine("\nNenhum pacote cadastrado. Indo direto ao menu de consulta.");
+        }
+
+        while (true)
+        {
+            Console.WriteLine("\n--- Menu de Consulta ---");
+            Console.WriteLine("1 - Buscar por código de rastreio");
+            Console.WriteLine("2 - Buscar por código de barras");
+            Console.WriteLine("3 - Listar todos os pacotes cadastrados");
+            Console.WriteLine("4 - Sair");
+            Console.Write("Escolha uma opção: ");
+
+            string opcao = Console.ReadLine()?.Trim();
+
+            if (opcao == "1")
+            {
+                Console.Write("\nDigite o código de rastreio para buscar: ");
+                string buscaRastreio = Console.ReadLine()?.Trim().ToUpper();
+                if (rastreios.TryGetValue(buscaRastreio, out string barras))
+                {
+                    Console.WriteLine($"✔ Pacote encontrado! Código de barras associado: {barras}");
+                }
+                else
+                {
+                    Console.WriteLine("❌ Nenhum pacote encontrado com esse código de rastreio. Verifique e tente novamente.");
+                }
+            }
+            else if (opcao == "2")
+            {
+                Console.Write("\nDigite o código de barras para buscar: ");
+                string buscaBarras = Console.ReadLine()?.Trim().ToUpper();
+                if (barrasParaRastreio.TryGetValue(buscaBarras, out string rastreio))
+                {
+                    Console.WriteLine($"✔ Pacote encontrado! Código de rastreio associado: {rastreio}");
+                }
+                else
+                {
+                    Console.WriteLine("❌ Nenhum pacote encontrado com esse código de barras. Verifique e tente novamente.");
+                }
+            }
+            else if (opcao == "3")
+            {
+                if (rastreios.Count == 0)
+                {
+                    Console.WriteLine("❌ Nenhum pacote cadastrado ainda.");
+                }
+                else
+                {
+                    Console.WriteLine("\n--- Lista de Todos os Pacotes ---");
+                    foreach (var item in rastreios)
+                    {
+                        Console.WriteLine($"Rastreio: {item.Key} | Barras: {item.Value}");
+                    }
+                }
+            }
+            else if (opcao == "4")
+            {
+                Console.WriteLine("Encerrando o sistema. Obrigado por usar!");
+                break;
+            }
+            else
+            {
+                Console.WriteLine("❌ Opção inválida! Escolha entre 1, 2, 3 ou 4.");
+            }
+        }
+    }
+}
